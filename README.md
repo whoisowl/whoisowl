@@ -10,7 +10,7 @@
 
 - 🎓 Software student, currently focused on becoming a **DevOps Engineer**
 - 🛠️ Working through a structured roadmap: Linux → Git → Docker → CI/CD → IaC → Kubernetes → Cloud/Monitoring
-- 🏆 Git & GitHub Certified
+- 📜 CompTIA Network+ certified
 - 🌍 Based in Tehran
 
 #### Currently building
@@ -20,8 +20,8 @@
 #### Learning Progress
 
 - ✅ **Linux Essentials** — Completed
-- ✅ **Git & GitHub** — Completed with Jadi on Maktabkhooneh
-- 🔄 **Python** — Currently learning
+- ✅ **Git & GitHub** — Certified — Jadi, Maktabkhooneh
+- ✅ **Python** — Course completed & certified
 - ⏳ **Docker** — Coming up
 - ⏳ **CI/CD** — Coming up
 - ⏳ **Infrastructure as Code** — Coming up
@@ -30,7 +30,7 @@
 
 #### Tech I'm learning
 
-`Python` `Bash` `Linux` `Git` `GitHub` `Docker` (coming up) `Kubernetes` (coming up)
+`Bash` `Linux` `Git` `GitHub` `Python` `Docker` (coming up) `Kubernetes` (coming up)
 
 #### Skills
 
@@ -45,7 +45,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.Linkedin.com/in/arian-salarian)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arian.slrn@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.me/Arianeshon)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Arianeshon)
 
 </div>
 
@@ -57,7 +57,7 @@
 
 - 🎓 دانشجوی نرم‌افزار، در حال حاضر تمرکزم روی تبدیل شدن به یک **مهندس DevOps** است
 - 🛠️ در حال گذراندن یک نقشه‌راه ساختاریافته: لینوکس → Git → داکر → CI/CD → IaC → کوبرنتیز → کلاود/مانیتورینگ
-- 🏆 مدرک گیت و گیت هاب
+- 📜 دارای مدرک CompTIA Network+
 - 🌍 ساکن تهران
 
 #### پروژه‌ای که در حال ساختش هستم
@@ -67,9 +67,9 @@
 #### پیشرفت مسیر یادگیری
 
 - ✅ **Linux Essentials** — تکمیل شده
-- ✅ **Git و GitHub** — تکمیل شده با دوره جادی در مکتب‌خونه
-- ✅ **Python** — در حال یادگیری
-- 🔄 **Docker** — به‌زودی
+- ✅ **Git و GitHub** — دارای گواهی — دوره جادی در مکتب‌خونه
+- ✅ **Python** — دوره تکمیل شده و دارای گواهی
+- ⏳ **Docker** — به‌زودی
 - ⏳ **CI/CD** — به‌زودی
 - ⏳ **Infrastructure as Code** — به‌زودی
 - ⏳ **Kubernetes** — به‌زودی
@@ -77,7 +77,7 @@
 
 #### تکنولوژی‌هایی که در حال یادگیری‌شان هستم
 
-`Python` `Bash` `Linux` `Git` `GitHub` `Docker` (به‌زودی) `Kubernetes` (به‌زودی)
+`Bash` `Linux` `Git` `GitHub` `Python` `Docker` (به‌زودی) `Kubernetes` (به‌زودی)
 
 #### مهارت‌ها
 
@@ -94,6 +94,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.Linkedin.com/in/arian-salarian)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arian.slrn@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.me/Arianeshon)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Arianeshon)
 
 </div>
