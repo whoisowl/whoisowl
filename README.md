@@ -188,6 +188,4 @@ My learning path toward becoming a DevOps Engineer.
 - [uptime-pinger](https://github.com/whoisowl/uptime-pinger)
 - [pylearn](https://github.com/whoisowl/pylearn)
 
-**قدم‌به‌قدم، با تمرین و ساخت پروژه‌های واقعی.**
-
 </div>
