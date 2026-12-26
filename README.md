@@ -68,8 +68,8 @@
 
 - ✅ **Linux Essentials** — تکمیل شده
 - ✅ **Git و GitHub** — تکمیل شده با دوره جادی در مکتب‌خونه
-- 🔄 **Python** — در حال یادگیری
-- ⏳ **Docker** — به‌زودی
+- ✅ **Python** — در حال یادگیری
+- 🔄 **Docker** — به‌زودی
 - ⏳ **CI/CD** — به‌زودی
 - ⏳ **Infrastructure as Code** — به‌زودی
 - ⏳ **Kubernetes** — به‌زودی
