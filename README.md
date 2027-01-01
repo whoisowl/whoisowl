@@ -17,6 +17,12 @@
 
 ---
 
+<p align="center">
+  <img width="49%" src="https://www.gitskins.com/api/section/stats?username=whoisowl&amp;theme=github-dark&amp;mode=dark" alt="GitHub stats for whoisowl" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=whoisowl&amp;theme=nightowl&amp;hide_border=true" alt="GitHub contribution streak for whoisowl" />
+</p>
+
+
 ## `$ whoami`
 
 I'm a Software Engineering student working toward becoming a **DevOps Engineer**.
